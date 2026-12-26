@@ -1,0 +1,35 @@
+
+package com.capgemini.training.programmingelement.level2;
+
+import java.util.Scanner;
+
+public class DoubleOpt {
+    public static void main(String[] args) {
+        Scanner input = new Scanner(System.in);
+
+        System.out.print("Enter a: ");
+        double a = input.nextDouble();
+
+        System.out.print("Enter b: ");
+        double b = input.nextDouble();
+
+        System.out.print("Enter c: ");
+        double c = input.nextDouble();
+
+        double result1 = a + b * c;
+        double result2 = a * b + c;
+
+        if (b != 0) {
+            double result3 = c + a / b;
+            double result4 = a % b + c;
+
+            System.out.println("The results of Double Operations are "
+                    + result1 + ", " + result2 + ", "
+                    + result3 + " and " + result4);
+        } else {
+            System.out.println("Division and modulus by zero are not possible");
+        }
+
+        input.close();
+    }
+}
