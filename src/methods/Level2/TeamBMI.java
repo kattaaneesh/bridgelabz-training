@@ -1,5 +1,7 @@
-import java.util.Scanner;
+package methods.Level2;
 
+
+import java.util.Scanner;
 public class TeamBMI {
 
     static double calculateBMI(double weight, double heightCm) {

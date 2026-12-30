@@ -1,3 +1,4 @@
+package arrays.Level1;
 import java.util.Scanner;
 
 public class SumOfNumbers {

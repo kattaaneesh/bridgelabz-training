@@ -1,5 +1,5 @@
 
-package com.capgemini.training.programmingelement.level1;
+package programmingelement.Level1;
 
 import java.util.Scanner;
 

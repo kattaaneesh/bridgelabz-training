@@ -1,4 +1,6 @@
+package methods.Level3;
 import java.util.Scanner;
+
 
 public class StudentScorecard {
 

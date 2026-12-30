@@ -1,3 +1,4 @@
+package arrays.Level2;
 import java.util.Scanner;
 
 public class DigitFrequency {

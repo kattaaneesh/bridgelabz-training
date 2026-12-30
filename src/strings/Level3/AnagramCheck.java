@@ -1,3 +1,4 @@
+package strings.Level3;
 import java.util.Scanner;
 
 public class AnagramCheck {

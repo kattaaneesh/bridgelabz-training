@@ -1,4 +1,6 @@
+package strings.Level1;
 import java.util.Scanner;
+
 
 public class StringUppercase {
 

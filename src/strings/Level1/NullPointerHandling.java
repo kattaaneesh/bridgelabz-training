@@ -1,3 +1,4 @@
+package strings.Level1;
 public class NullPointerHandling {
 
     static void generateException() {

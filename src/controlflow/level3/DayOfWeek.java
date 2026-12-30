@@ -1,4 +1,4 @@
-package com.capgemini.training.controlflow.level3;
+package controlflow.level3;
 
 public class DayOfWeek {
     public static void main(String[] args) {

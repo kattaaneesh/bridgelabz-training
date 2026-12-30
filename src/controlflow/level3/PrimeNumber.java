@@ -1,4 +1,4 @@
-package com.capgemini.training.controlflow.level3;
+package controlflow.level3;
 import java.util.Scanner;
 
 public class PrimeNumber {

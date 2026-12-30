@@ -1,5 +1,5 @@
 
-package com.capgemini.training.programmingelement.level1;
+package programmingelement.Level1;
 
 public class KilometerToMiles {
     public static void main(String[] args) {

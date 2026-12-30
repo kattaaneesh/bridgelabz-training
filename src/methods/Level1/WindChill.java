@@ -1,4 +1,6 @@
+package methods.Level1;
 import java.util.Scanner;
+
 
 public class WindChill {
 
