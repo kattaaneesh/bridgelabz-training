@@ -1,6 +1,6 @@
 # BridgeLabz Training
 
-Daily practice, Java programs and assignments completed during Capgemini training.
+Daily practice and assignments from the Capgemini training.
 
 ## Branch
 
@@ -11,6 +11,7 @@ Daily practice, Java programs and assignments completed during Capgemini trainin
 - Arrays
 - Control Flow
 - Programming Elements
+- Java Strings
 
 ## Project Structure
 
@@ -20,7 +21,8 @@ bridgelabz-training/
 ├── src/
 │   ├── arrays/
 │   ├── controlflow/
-│   └── programmingelement/
+│   ├── programmingelement/
+│   └── strings/
 │
 ├── .gitignore
 ├── pom.xml
@@ -29,11 +31,12 @@ bridgelabz-training/
 
 ## Daily Log
 
-| **Date** | **Branch** | **Work Done** | **Issues Faced** |
+| Date | Branch | Work Done | Issues Faced |
 |---|---|---|---|
 | 22-12-2026 | feature/core-programming | programmingelement | None |
 | 23-12-2026 | feature/core-programming | controlflow | None |
 | 24-12-2026 | feature/core-programming | arrays | None |
+| 28-12-2026 | feature/core-programming | strings | None |
 
 ## Technologies Used
 
@@ -46,4 +49,4 @@ bridgelabz-training/
 
 ## Objective
 
-To develop Java programming skills through regular practice, assignments and hands-on problem solving.
+To improve Java programming skills through daily practice, assignments and problem-solving.
